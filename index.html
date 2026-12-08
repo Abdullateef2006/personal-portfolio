@@ -883,6 +883,151 @@
             transition: color .35s;
         }
 
+        /* ─── APPS ─── */
+        #apps {
+            border-top: 1px solid var(--border);
+        }
+
+        .apps-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 1.5rem;
+            margin-top: 4.5rem;
+        }
+
+        .app-card {
+            background: var(--bg2);
+            border: 1px solid var(--border);
+            padding: 2.8rem 2.4rem;
+            position: relative;
+            transition: background .3s, border-color .3s, transform .3s;
+        }
+
+        .app-card:hover {
+            background: var(--bg3);
+            border-color: var(--borderL);
+        }
+
+        .app-card-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-bottom: 1.8rem;
+        }
+
+        .app-status {
+            display: inline-flex;
+            align-items: center;
+            gap: .55rem;
+            font-family: 'DM Mono', monospace;
+            font-size: .68rem;
+            letter-spacing: .12em;
+            text-transform: uppercase;
+            color: var(--fg2);
+        }
+
+        .app-platforms {
+            display: inline-flex;
+            align-items: center;
+            gap: .6rem;
+            color: var(--fg3);
+            font-size: .95rem;
+        }
+
+        .app-title {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 2.3rem;
+            letter-spacing: .04em;
+            color: var(--fg);
+            line-height: 1.05;
+            margin-bottom: .4rem;
+        }
+
+        .app-tagline {
+            font-family: 'DM Mono', monospace;
+            font-size: .68rem;
+            letter-spacing: .1em;
+            text-transform: uppercase;
+            color: var(--fg3);
+            margin-bottom: 1.1rem;
+        }
+
+        .app-desc {
+            color: var(--fg2);
+            font-size: .92rem;
+            line-height: 1.75;
+            max-width: 72ch;
+        }
+
+        .app-store-note {
+            display: flex;
+            align-items: flex-start;
+            gap: .75rem;
+            margin-top: 1.5rem;
+            padding: .95rem 1.2rem;
+            border: 1px solid var(--borderL);
+            background: var(--bg);
+            color: var(--fg2);
+            font-family: 'DM Mono', monospace;
+            font-size: .74rem;
+            line-height: 1.6;
+        }
+
+        .app-store-note i {
+            color: var(--fg);
+            margin-top: .2rem;
+            flex-shrink: 0;
+        }
+
+        .app-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: .85rem;
+            margin-top: 1.6rem;
+        }
+
+        .app-store-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: .65rem;
+            padding: .7rem 1.2rem;
+            border: 1px solid var(--borderL);
+            background: transparent;
+            color: var(--fg);
+            text-decoration: none;
+            font-family: 'DM Mono', monospace;
+            font-size: .72rem;
+            letter-spacing: .08em;
+            text-transform: uppercase;
+            cursor: none;
+            transition: background .25s, color .25s, border-color .25s, transform .25s;
+        }
+
+        .app-store-btn:hover {
+            background: var(--fg);
+            color: var(--bg);
+            border-color: var(--fg);
+            transform: translateY(-2px);
+        }
+
+        .app-store-btn-primary {
+            background: var(--fg);
+            color: var(--bg);
+            border-color: var(--fg);
+        }
+
+        .app-store-btn-primary:hover {
+            background: transparent;
+            color: var(--fg);
+        }
+
+        #experience {
+            border-top: 1px solid var(--border);
+            background: var(--bg2);
+        }
+
         /* ─── EDUCATION ─── */
         #education {
             border-top: 1px solid var(--border);
@@ -1602,6 +1747,14 @@
             #gh-repos-grid {
                 grid-template-columns: 1fr;
             }
+
+            .apps-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .app-card {
+                padding: 2rem 1.5rem;
+            }
         }
 
         /* ─── PORTFOLIO PAGINATION ─── */
@@ -1753,6 +1906,7 @@
             <li><a href="#about" data-en="About" data-ar="نبذة">About</a></li>
             <li><a href="#skills" data-en="Skills" data-ar="مهارات">Skills</a></li>
             <li><a href="#projects" data-en="Projects" data-ar="مشاريع">Projects</a></li>
+            <li><a href="#apps" data-en="Apps" data-ar="تطبيقات">Apps</a></li>
             <li><a href="#experience" data-en="Experience" data-ar="خبرة">Experience</a></li>
             <li><a href="#education" data-en="Education" data-ar="تعليم">Education</a></li>
             <li><a href="#contact" data-en="Contact" data-ar="تواصل">Contact</a></li>
@@ -1807,20 +1961,26 @@
                     </a>
                 </li>
                 <li>
-                    <a href="#experience" onclick="toggleMobileMenu()">
+                    <a href="#apps" onclick="toggleMobileMenu()">
                         <span class="sidebar-num">04</span>
+                        <span class="sidebar-text" data-en="Apps" data-ar="تطبيقات">Apps</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#experience" onclick="toggleMobileMenu()">
+                        <span class="sidebar-num">05</span>
                         <span class="sidebar-text" data-en="Experience" data-ar="خبرة">Experience</span>
                     </a>
                 </li>
                 <li>
                     <a href="#education" onclick="toggleMobileMenu()">
-                        <span class="sidebar-num">05</span>
+                        <span class="sidebar-num">06</span>
                         <span class="sidebar-text" data-en="Education" data-ar="تعليم">Education</span>
                     </a>
                 </li>
                 <li>
                     <a href="#contact" onclick="toggleMobileMenu()">
-                        <span class="sidebar-num">06</span>
+                        <span class="sidebar-num">07</span>
                         <span class="sidebar-text" data-en="Contact" data-ar="تواصل">Contact</span>
                     </a>
                 </li>
@@ -2347,8 +2507,29 @@
                                 class="fas fa-arrow-up-right-from-square"></i></a></div>
                 </div>
 
-                <div class="proj-item reveal" data-type="github">
+                <div class="proj-item reveal" data-type="live">
                     <div class="proj-num">006</div>
+                    <div>
+                        <a href="https://vrede.app/" target="_blank" rel="noopener noreferrer"
+                            class="proj-title">Vrede <span class="proj-live-badge">Live</span></a>
+                        <p class="proj-desc"
+                            data-en="A fullstack teaching and learning platform for educators, tutors, and learners — unifying live and self-paced classes, resource libraries, assignments, and group communication. Live on web (vrede.app) and available on Google Play Store &amp; Apple App Store (search &quot;Vrede&quot;)."
+                            data-ar="منصة تعليمية متكاملة للمعلمين والمدربين والمتعلمين تجمع بين الفصول المباشرة والذاتية ومكتبات الموارد والواجبات والتواصل الجماعي — متوفرة على الويب (vrede.app) وعلى متجر Google Play ومتجر Apple App Store (ابحث عن &quot;Vrede&quot;).">
+                            A fullstack teaching and learning platform for educators, tutors, and learners — unifying
+                            live and self-paced classes, resource libraries, assignments, and group communication. Live
+                            on web (vrede.app) and available on Google Play Store &amp; Apple App Store (search
+                            &ldquo;Vrede&rdquo;).</p>
+                        <div class="proj-tags"><span class="proj-tag">React Native</span><span
+                                class="proj-tag">Expo</span><span class="proj-tag">Fullstack</span><span
+                                class="proj-tag">iOS &amp; Android</span><span class="proj-tag">Mobile App</span></div>
+                    </div>
+                    <div class="proj-links"><a href="https://vrede.app/" target="_blank" rel="noopener noreferrer"
+                            class="proj-link" aria-label="Visit Vrede website"><i
+                                class="fas fa-arrow-up-right-from-square"></i></a></div>
+                </div>
+
+                <div class="proj-item reveal" data-type="github">
+                    <div class="proj-num">007</div>
                     <div>
                         <a href="https://github.com/Abdullateef2006/lateco" target="_blank"
                             class="proj-title">Lateco</a>
@@ -2365,7 +2546,7 @@
                 </div>
 
                 <div class="proj-item reveal" data-type="github">
-                    <div class="proj-num">007</div>
+                    <div class="proj-num">008</div>
                     <div>
                         <a href="https://github.com/Abdullateef2006/SocialSphere" target="_blank"
                             class="proj-title">SocialSphere</a>
@@ -2385,7 +2566,7 @@
                 </div>
 
                 <div class="proj-item reveal" data-type="github">
-                    <div class="proj-num">008</div>
+                    <div class="proj-num">009</div>
                     <div>
                         <a href="https://github.com/Abdullateef2006/ErrandLink" target="_blank"
                             class="proj-title">ErrandLink</a>
@@ -2404,7 +2585,7 @@
                 </div>
 
                 <div class="proj-item reveal" data-type="github">
-                    <div class="proj-num">009</div>
+                    <div class="proj-num">010</div>
                     <div>
                         <a href="https://github.com/Abdullateef2006/SwiftCart-Pro" target="_blank"
                             class="proj-title">SwiftCart-Pro</a>
@@ -2423,7 +2604,7 @@
                 </div>
 
                 <div class="proj-item reveal" data-type="github">
-                    <div class="proj-num">010</div>
+                    <div class="proj-num">011</div>
                     <div>
                         <a href="https://github.com/Abdullateef2006/WhisperSend" target="_blank"
                             class="proj-title">WhisperSend</a>
@@ -2442,7 +2623,7 @@
                 </div>
 
                 <div class="proj-item reveal" data-type="github">
-                    <div class="proj-num">011</div>
+                    <div class="proj-num">012</div>
                     <div>
                         <a href="https://github.com/Abdullateef2006/medvaults" target="_blank"
                             class="proj-title">MedVaults</a>
@@ -2461,7 +2642,7 @@
                 </div>
 
                 <div class="proj-item reveal" data-type="github">
-                    <div class="proj-num">012</div>
+                    <div class="proj-num">013</div>
                     <div>
                         <a href="https://github.com/Abdullateef2006/VideoMeet" target="_blank"
                             class="proj-title">VideoMeet</a>
@@ -2480,7 +2661,7 @@
                 </div>
 
                 <div class="proj-item reveal" data-type="github">
-                    <div class="proj-num">013</div>
+                    <div class="proj-num">014</div>
                     <div>
                         <a href="https://github.com/Abdullateef2006/EduLearn" target="_blank"
                             class="proj-title">EduLearn</a>
@@ -2499,7 +2680,7 @@
                 </div>
 
                 <div class="proj-item reveal" data-type="github">
-                    <div class="proj-num">014</div>
+                    <div class="proj-num">015</div>
                     <div>
                         <a href="https://github.com/Abdullateef2006/EduPresence" target="_blank"
                             class="proj-title">EduPresence</a>
@@ -2518,7 +2699,7 @@
                 </div>
 
                 <div class="proj-item reveal" data-type="github">
-                    <div class="proj-num">015</div>
+                    <div class="proj-num">016</div>
                     <div>
                         <a href="https://github.com/Abdullateef2006/recyclu" target="_blank"
                             class="proj-title">Recyclu</a>
@@ -2537,7 +2718,7 @@
                 </div>
 
                 <div class="proj-item reveal" data-type="github">
-                    <div class="proj-num">016</div>
+                    <div class="proj-num">017</div>
                     <div>
                         <a href="https://github.com/Abdullateef2006/CollabBlog" target="_blank"
                             class="proj-title">CollabBlog</a>
@@ -2597,7 +2778,7 @@
                 <div class="live-top">
                     <div class="live-dot"></div><i class="fas fa-arrow-right live-arrow"></i>
                 </div>
-                <div class="live-title">Nexucon Live</div>
+                <div class="live-title">Nexucon</div>
                 <div class="live-url">nexucon.net</div>
                 <p class="live-desc" data-en="Enterprise structural engineering and construction intelligence platform."
                     data-ar="منصة ذكاء هندسية معمارية وبناء مؤسسية.">Enterprise structural engineering and construction intelligence platform.</p>
@@ -2621,28 +2802,91 @@
                     data-ar="منصة لتوسيع المشاريع الرقمية الناشئة.">Tech startup platform for scaling digital ventures.
                 </p>
             </a>
+            <a href="https://vrede.app/" target="_blank" rel="noopener noreferrer" class="live-card">
+                <div class="live-top">
+                    <div class="live-dot"></div><i class="fas fa-arrow-right live-arrow"></i>
+                </div>
+                <div class="live-title">Vrede</div>
+                <div class="live-url">vrede.app</div>
+                <p class="live-desc"
+                    data-en="Teaching &amp; learning platform on web and mobile — search &quot;Vrede&quot; on Google Play Store &amp; Apple App Store."
+                    data-ar="منصة تعليمية على الويب والجوال — ابحث عن &quot;Vrede&quot; على Google Play و Apple App Store.">
+                    Teaching &amp; learning platform on web and mobile — search &ldquo;Vrede&rdquo; on Google Play Store &amp; Apple App Store.
+                </p>
+            </a>
+        </div>
+    </section>
+
+    <!-- APPS -->
+    <section id="apps">
+        <div class="sec-label" data-num="05" data-en="Apps" data-ar="التطبيقات">Apps</div>
+        <h2 class="sec-title reveal" data-en="Shipped<br>Mobile Apps" data-ar="تطبيقات<br>الجوال">Shipped<br>Mobile Apps</h2>
+        <div class="apps-grid reveal">
+            <div class="app-card">
+                <div class="app-card-top">
+                    <div class="app-status">
+                        <span class="live-dot" style="margin-top:0"></span>
+                        <span data-en="Live on iOS, Android &amp; Web" data-ar="متوفر على iOS و Android والويب">Live on iOS, Android &amp; Web</span>
+                    </div>
+                    <div class="app-platforms" aria-label="Available platforms">
+                        <i class="fab fa-google-play" title="Google Play Store"></i>
+                        <i class="fab fa-apple" title="Apple App Store"></i>
+                        <i class="fas fa-globe" title="Web App"></i>
+                    </div>
+                </div>
+                <div class="app-title">Vrede</div>
+                <div class="app-tagline">
+                    <span data-en="Full Stack Mobile Application · React Native &amp; Expo"
+                        data-ar="تطبيق جوال متكامل · React Native و Expo">Full Stack Mobile Application · React Native &amp; Expo</span>
+                </div>
+                <p class="app-desc"
+                    data-en="A teaching and learning platform built for independent educators, tutors, coaches, and learners — bringing live and self-paced classes, resource libraries, assignments, and group communication together into one seamless experience."
+                    data-ar="منصة تعليم وتعلّم مصممة للمعلمين والمدربين والمتعلمين — تجمع بين الفصول المباشرة والذاتية ومكتبات الموارد والواجبات والتواصل الجماعي في تجربة واحدة سلسة.">
+                    A teaching and learning platform built for independent educators, tutors, coaches, and learners — bringing live and self-paced classes, resource libraries, assignments, and group communication together into one seamless experience.
+                </p>
+                <div class="app-store-note">
+                    <i class="fas fa-search"></i>
+                    <span data-en="Find it on mobile: search &quot;Vrede&quot; on the Google Play Store or Apple App Store to download the app."
+                        data-ar="للعثور عليه على الجوال: ابحث عن &quot;Vrede&quot; في متجر Google Play أو Apple App Store لتحميل التطبيق.">
+                        Find it on mobile: search &ldquo;Vrede&rdquo; on the Google Play Store or Apple App Store to download the app.
+                    </span>
+                </div>
+                <div class="app-actions">
+                    <a href="https://vrede.app/" target="_blank" rel="noopener noreferrer"
+                        class="app-store-btn app-store-btn-primary">
+                        <i class="fas fa-globe"></i>
+                        <span data-en="Visit vrede.app" data-ar="زيارة vrede.app">Visit vrede.app</span>
+                        <i class="fas fa-arrow-up-right-from-square"></i>
+                    </a>
+                    <a href="https://play.google.com/store/search?q=Vrede&c=apps" target="_blank"
+                        rel="noopener noreferrer" class="app-store-btn">
+                        <i class="fab fa-google-play"></i>
+                        <span data-en="Search on Play Store" data-ar="بحث في Play Store">Search on Play Store</span>
+                    </a>
+                    <a href="https://apps.apple.com/us/search?term=Vrede" target="_blank" rel="noopener noreferrer"
+                        class="app-store-btn">
+                        <i class="fab fa-apple"></i>
+                        <span data-en="Search on App Store" data-ar="بحث في App Store">Search on App Store</span>
+                    </a>
+                </div>
+                <div class="proj-tags" style="margin-top:1.5rem">
+                    <span class="proj-tag">React Native</span>
+                    <span class="proj-tag">Expo</span>
+                    <span class="proj-tag">Fullstack</span>
+                    <span class="proj-tag">iOS</span>
+                    <span class="proj-tag">Android</span>
+                    <span class="proj-tag">Web</span>
+                </div>
+            </div>
         </div>
     </section>
 
     <!-- EXPERIENCE -->
     <section id="experience">
-        <div class="sec-label" data-num="05" data-en="Experience" data-ar="الخبرة المهنية">Experience</div>
+        <div class="sec-label" data-num="06" data-en="Experience" data-ar="الخبرة المهنية">Experience</div>
         <h2 class="sec-title reveal" data-en="Professional<br>Experience" data-ar="الخبرة<br>المهنية">
             Professional<br>Experience</h2>
         <div class="timeline reveal">
-            <div class="titem">
-                <div class="tyear" data-en="Present" data-ar="الحاضر">Present</div>
-                <div>
-                    <div class="ttitle" data-en="Full Stack Mobile App Dev at Vrede"
-                        data-ar="مطور تطبيقات الجوال في Vrede">Full Stack Mobile App Dev at Vrede</div>
-                    <div class="tsub" data-en="July 2026 – Present" data-ar="يوليو 2026 – حتى الآن">July 2026 –
-                        Present</div>
-                    <p style="font-size:0.88rem;color:var(--fg2);margin-top:0.4rem;line-height:1.5"
-                        data-en="Developing and scaling full stack mobile applications."
-                        data-ar="تطوير وتوسيع تطبيقات الجوال المتكاملة.">
-                        Developing and scaling full stack mobile applications.</p>
-                </div>
-            </div>
             <div class="titem">
                 <div class="tyear" data-en="Present" data-ar="الحاضر">Present</div>
                 <div>
@@ -2686,6 +2930,19 @@
                 </div>
             </div>
             <div class="titem">
+                <div class="tyear">2026</div>
+                <div>
+                    <div class="ttitle" data-en="Full Stack Mobile App Dev at Vrede"
+                        data-ar="مطور تطبيقات الجوال في Vrede">Full Stack Mobile App Dev at Vrede</div>
+                    <div class="tsub" data-en="July 2026 – November 2026" data-ar="يوليو 2026 – نوفمبر 2026">July 2026 –
+                        November 2026</div>
+                    <p style="font-size:0.88rem;color:var(--fg2);margin-top:0.4rem;line-height:1.5"
+                        data-en="Developed and scaled full stack mobile applications."
+                        data-ar="تطوير وتوسيع تطبيقات الجوال المتكاملة.">
+                        Developed and scaled full stack mobile applications.</p>
+                </div>
+            </div>
+            <div class="titem">
                 <div class="tyear">2025</div>
                 <div>
                     <div class="ttitle" data-en="Fullstack Developer at Rosqin" data-ar="مطوّر متكامل في Rosqin">
@@ -2704,7 +2961,7 @@
 
     <!-- EDUCATION -->
     <section id="education">
-        <div class="sec-label" data-num="06" data-en="Education" data-ar="التعليم">Education</div>
+        <div class="sec-label" data-num="07" data-en="Education" data-ar="التعليم">Education</div>
         <h2 class="sec-title reveal" data-en="Background &<br>Education" data-ar="الخلفية<br>والتعليم">Background
             &amp;<br>Education</h2>
         <div class="timeline reveal">
@@ -2761,7 +3018,7 @@
 
     <!-- CONTACT -->
     <section id="contact">
-        <div class="sec-label" data-num="07" data-en="Contact" data-ar="التواصل">Contact</div>
+        <div class="sec-label" data-num="08" data-en="Contact" data-ar="التواصل">Contact</div>
         <div class="contact-inner">
             <div class="reveal">
                 <h2 class="sec-title" data-en="Let's Build<br>Something." data-ar="لنبنِ<br>شيئاً معاً.">Let's
@@ -2783,7 +3040,7 @@
                     </a>
                     <a href="tel:+2348105205052" class="crow">
                         <div class="crow-icon"><i class="fas fa-phone"></i></div><span
-                            class="crow-label">+234-810-520-5052</span>
+                            class="crow-label">+234-906-091-2363</span>
                     </a>
                     <a href="https://wa.link/6tu8io" target="_blank" class="crow">
                         <div class="crow-icon"><i class="fab fa-whatsapp"></i></div><span class="crow-label"
